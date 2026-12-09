@@ -1,0 +1,1 @@
+import{i as r}from"./i18n-gcXbswCU.js";function s(n){switch(n){case"success":return r._t("Admin.STATUS_SUCCESS","Success");case"warning":return r._t("Admin.STATUS_WARNING","Warning");case"error":return r._t("Admin.STATUS_ERROR","Error");default:return r._t("Admin.STATUS_INFO","Information")}}export{s};
