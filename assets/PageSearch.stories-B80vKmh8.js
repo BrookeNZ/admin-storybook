@@ -1,0 +1,107 @@
+import{j as U}from"./jsx-runtime-u17CrQMm.js";import{r as i}from"./iframe-DqrstsPW.js";import{w as H,a as C,u as N}from"./chrome-Ng0dxQ0J.js";import{c as v}from"./PageLabel-BzX8LzlB.js";import{P as _}from"./PageSearch-C1gpU-3V.js";import"./preload-helper-PPVm8Dsz.js";import"./index-8EX0xr4S.js";import"./index-_vCBwYQt.js";import"./index-CjNuCj6y.js";import"./linkContext-DwcoPIVT.js";import"./i18n-gcXbswCU.js";import"./ReloginDialog-CONU9bBV.js";import"./relogin-BmkD8zsl.js";import"./Dialog-BlvTE7mi.js";import"./Alert-CcVeVKbw.js";import"./NoticeShell-Dnx5W24n.js";import"./IconButton-CgSPqa1b.js";import"./ButtonBase-BUwrTxLR.js";import"./children-C88kILqT.js";import"./classNames-CN4lTu6a.js";import"./VisuallyHidden-BOOSNEOQ.js";import"./icons-Bu-mBxjM.js";import"./Icon-xjKScHUR.js";import"./iconSizeContext-DGmnkSTz.js";import"./focusable-A9QzpVbx.js";import"./Heading-33s2IbqJ.js";import"./Stack-CsRQMg7M.js";import"./fieldLayoutContext-a6V7Npf-.js";import"./tabStripRuleContext-DtnmPvmy.js";import"./formSchema-KvSQrg4n.js";import"./fieldProps-ChYhALkl.js";import"./Toast-BYxfT-sO.js";import"./useMergedRef-Sq_-37Z2.js";import"./LiteralField-ByeNqWcM.js";import"./Literal-CVdPwyWB.js";import"./FieldHolderParts-BcMHbRsv.js";import"./actionIcons-Dryi3mvj.js";import"./Button-CdgXuAB5.js";import"./IconLabel-gM4A6eQb.js";import"./Link-BCdmpf_v.js";import"./Tag-B4ZYehlf.js";import"./TabStrip-ALnV2Nc1.js";import"./InvalidMark-RZXAb6dB.js";import"./Text-DrCnfOFi.js";import"./CollapseButton-A-71um4s.js";import"./useLoadingDelay-PT1Kteh6.js";import"./StatusMessage-BeQ29ZGG.js";import"./FormMessages-CbK693F7.js";import"./Group-D9gpIs2C.js";import"./ChoiceMenu-CuebbtbM.js";import"./Popover-DolNIVHu.js";import"./SearchField-7MyBOxfD.js";import"./AnchoredLayer-Cz_LIXkX.js";import"./Toolbar-McXa1XMa.js";import"./SessionEndedMessage-Cp1xEhTt.js";import"./Skeleton-C7gCsTfv.js";import"./ConfirmDialog-B1nOA26F.js";import"./ErrorText-DNvNbdv_.js";import"./HtmlReadonlyField-pVUpdADS.js";import"./FieldHolder-BLXIj-E4.js";import"./Tip-BXVMoWm1.js";import"./ServerHtmlField-DT8MXLka.js";import"./ChromeFormAction-BRMETlf8.js";import"./describedBy-C2HmAjFO.js";import"./ReadonlyText-D3-Eg4Id.js";import"./MoneyField-C7LWYUuX.js";import"./plainControl-Dgog9as3.js";import"./UnsavedChangesIndicator-K7U-3W3d.js";import"./TabItem-DYnJav9I.js";import"./Textarea-DXrhbx71.js";import"./TextInput-qQUueTPz.js";import"./NumberField-Dy0D9UeA.js";import"./HiddenField-Lj7Gyqbr.js";import"./DateField-Coj2h5au.js";import"./TimeField-CTM79Yew.js";import"./DatetimeField-BIOUg63b.js";import"./CheckboxField-CLQDBI8C.js";import"./Checkbox-CAlaWl19.js";import"./SingleSelectField-COLQQNA0.js";import"./Select-BHaZkZBY.js";import"./OptionsetField-BeIhZxeA.js";import"./RadioGroup-BvBMRqrz.js";import"./ChoiceGroup-5Jpcq3BG.js";import"./CheckboxSetField-Bd73Gfqk.js";import"./CheckboxGroup-DFMDKOn2.js";import"./PermissionCheckboxSetField-lvpa6uA7.js";import"./ListboxField-BqhRP68e.js";import"./Combobox-izfdn-13.js";import"./ReadonlyField-BGVOF9o5.js";import"./LookupField-ChlPCmxf.js";import"./HeaderField-BkxiZKA3.js";import"./LabelField-7leslTFX.js";import"./StandaloneLabel-BEns2Uyj.js";import"./CompositeField-DZi2LOjk.js";import"./FieldGroup-DlUIBUWe.js";import"./ToggleCompositeField-n1L-UCO_.js";import"./Disclosure-D0lEnyrY.js";import"./Tabs-C3P0LAJQ.js";import"./MenuField-BMPnn-p5.js";import"./DataTable-CQC8iMqW.js";import"./Card-CbEmIYHW.js";import"./Pagination-DUdCe2lT.js";import"./TagList-G0JEw7xf.js";import"./Badge-BDEcipIs.js";import"./UnsavedChangesDialog-CeiLP6Ad.js";/* empty css               */import"./useDebouncedValue-DbNk9E74.js";const y={items:[{id:11,parentId:2,title:"Fabric",menuTitle:"Fabric",urlSegment:"fabric",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:8,ancestorIds:[1,2]},{id:48,parentId:20,title:"Tab block",menuTitle:"Tab block",urlSegment:"tab-block",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:20,ancestorIds:[20]}],pageInfo:{totalCount:2,pageSize:20,page:1,hasMore:!1}},q={items:[{id:19,parentId:2,title:"Plain page sibling",menuTitle:"Plain page sibling",urlSegment:"plain-page-sibling",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:11,ancestorIds:[1,2]},{id:53,parentId:2,title:"Sibling menu hidden",menuTitle:"Sibling menu hidden",urlSegment:"sibling-menu-hidden",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:16,ancestorIds:[1,2]},{id:49,parentId:2,title:"Sibling menu page (default)",menuTitle:"Sibling menu page (default)",urlSegment:"sibling-menu-page-default",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:12,ancestorIds:[1,2]},{id:2,parentId:1,title:"Sibling page",menuTitle:"Sibling page",urlSegment:"sibling-page",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:12,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[1]}],pageInfo:{totalCount:4,pageSize:20,page:1,hasMore:!1}},k={items:[{id:13905,parentId:11368,title:"Bamboo care in winter",menuTitle:"Bamboo care in winter",urlSegment:"bamboo-2568",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11368]},{id:15069,parentId:12741,title:"Bamboo for hedges",menuTitle:"Bamboo for hedges",urlSegment:"bamboo-3732",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[{key:"modified",text:"Modified",title:"Item has unpublished changes"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11604,12741]},{id:19048,parentId:18714,title:"Bamboo in containers",menuTitle:"Bamboo in containers",urlSegment:"bamboo-7639",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11747,18714]},{id:12106,parentId:11829,title:"Black bamboo",menuTitle:"Black bamboo",urlSegment:"bamboo-769",className:"App\\PageTypes\\BlocksPage",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11829]},{id:19529,parentId:14406,title:"Bamboo and frost",menuTitle:"Bamboo and frost",urlSegment:"bamboo-8120",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11787,12475,14116,14406]},{id:12861,parentId:11382,title:"Bamboo flooring",menuTitle:"Bamboo flooring",urlSegment:"bamboo-1524",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:3,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11382]},{id:12865,parentId:12566,title:"Bamboo screens",menuTitle:"Bamboo screens",urlSegment:"bamboo-1528",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:2,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11389,12054,12566]},{id:15884,parentId:15812,title:"Bamboo root barriers",menuTitle:"Bamboo root barriers",urlSegment:"bamboo-4547",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11337,11936,12926,13479,15812]},{id:18590,parentId:14404,title:"Clumping bamboo",menuTitle:"Clumping bamboo",urlSegment:"bamboo-7181",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11776,12149,12639,13325,14404]},{id:18980,parentId:13508,title:"Running bamboo",menuTitle:"Running bamboo",urlSegment:"bamboo-7571",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11337,11642,13508]},{id:19560,parentId:18519,title:"Bamboo for shade",menuTitle:"Bamboo for shade",urlSegment:"bamboo-8151",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11888,18519]},{id:20009,parentId:17110,title:"Golden bamboo",menuTitle:"Golden bamboo",urlSegment:"bamboo-8600",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11337,11696,13063,13649,17110]},{id:12511,parentId:12193,title:"Bamboo pruning",menuTitle:"Bamboo pruning",urlSegment:"bamboo-1174",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[{key:"modified",text:"Modified",title:"Item has unpublished changes"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11931,11982,12193]},{id:13309,parentId:12237,title:"Bamboo propagation",menuTitle:"Bamboo propagation",urlSegment:"bamboo-1972",className:"App\\PageTypes\\BlocksPage",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:3,statusFlags:[],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11337,11923,12237]},{id:13361,parentId:13311,title:"Bamboo pests",menuTitle:"Bamboo pests",urlSegment:"bamboo-2024",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11383,12892,13311]},{id:14034,parentId:11920,title:"Bamboo watering",menuTitle:"Bamboo watering",urlSegment:"bamboo-2697",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:5,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11337,11920]},{id:14083,parentId:12433,title:"Dwarf bamboo",menuTitle:"Dwarf bamboo",urlSegment:"bamboo-2746",className:"App\\PageTypes\\SiblingMenuPage",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11609,12314,12433]},{id:14322,parentId:12573,title:"Giant bamboo",menuTitle:"Giant bamboo",urlSegment:"bamboo-2985",className:"Page",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"modified",text:"Modified",title:"Item has unpublished changes"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11421,12221,12573]},{id:14928,parentId:11365,title:"Bamboo for wind shelter",menuTitle:"Bamboo for wind shelter",urlSegment:"bamboo-3591",className:"App\\PageTypes\\BlocksPage",isHomePage:!1,iconUrl:null,hasChildren:!0,childCount:1,statusFlags:[],canEdit:!0,canDelete:!0,sort:2,ancestorIds:[11365]},{id:15188,parentId:14749,title:"Bamboo timber",menuTitle:"Bamboo timber",urlSegment:"bamboo-3851",className:"App\\PageTypes\\BlocksPage",isHomePage:!1,iconUrl:null,hasChildren:!1,childCount:0,statusFlags:[{key:"addedtodraft",text:"Draft",title:"Item has not been published yet"}],canEdit:!0,canDelete:!0,sort:1,ancestorIds:[11588,12148,14749]}],pageInfo:{totalCount:1e4,pageSize:20,page:1,hasMore:!0}},A={items:[],pageInfo:{totalCount:0,pageSize:20,page:1,hasMore:!1}},R={status:"error",errors:[{type:"error",code:403,value:"Your session has ended. Log in again to continue.",reason:"notLoggedIn"}]},S="admin/pages/edit/SearchForm/schema",a=(e,s,r,t={})=>({name:`Search__${e}`,id:`CMSPageEditController_SearchForm_Search_${e}`,type:r==="Hidden"?"hidden":"text",schemaType:r,component:null,title:s,readOnly:!1,disabled:!1,data:[],...t}),P=(e,s)=>({name:`Search__${e}`,id:`CMSPageEditController_SearchForm_Search_${e}`,value:"",message:null,data:[],source:s.map(([r,t])=>({value:r,title:t,disabled:!1}))}),F={id:S,schema:{fields:[a("q","General search","Hidden"),a("FilterClass","Page status","SingleSelect",{data:{hasEmptyDefault:!0,emptyString:"All pages"}}),a("ClassName","Page type","SingleSelect",{data:{hasEmptyDefault:!0,emptyString:"Any"}}),a("LastEdited","Last edited","Structural",{component:"FieldGroup",data:{tag:"div",legend:null},children:[a("LastEdited_SearchFrom","From","Date",{type:"date",data:{html5:!0}}),a("LastEdited_SearchTo","To","Date",{type:"date",data:{html5:!0}})]}),a("Title","Page name","Hidden")]},state:{id:"CMSPageEditController_SearchForm",fields:[P("FilterClass",[["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_DeletedPages","All pages, including archived"],["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_StatusDeletedPages","Archived pages"],["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_StatusDraftPages","Draft pages"],["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_StatusRemovedFromDraftPages","Live but removed from draft"],["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_ChangedPages","Modified pages"],["SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_PublishedPages","Published pages"]]),P("ClassName",[["Page","Page"],["SilverStripe\\CMS\\Model\\RedirectorPage","Redirector page"],["SilverStripe\\CMS\\Model\\VirtualPage","Virtual page"]])]}},n=e=>`admin/pages/tree/search?q=${e}`,x="SilverStripe\\CMS\\Model\\SiteTree",L=({query:e,opened:s,filter:r})=>{const t=N(),T=i.useMemo(()=>v(new URL("admin/pages/tree/",document.baseURI).href,t.server),[t]),[E,f]=i.useState(e),[D,M]=i.useState(r),B=i.useMemo(()=>({schemaUrl:S,Panel:t.components.get("GridField.FilterPanel"),Tags:t.components.get("GridField.FilterTags")}),[t]);return U.jsx(_,{id:"pages-search",api:T,useServerQuery:t.server.useQuery,recordClass:x,editPath:w=>`/pages/edit/show/${w}`,query:E,onQueryChange:f,filter:D,onFilterChange:M,filters:B,onClose:s?()=>f(""):void 0})},zt={title:"Modules/Pages/PageSearch",component:L,tags:["autodocs"],decorators:[H],parameters:{chrome:{path:"/pages",module:"silverstripe/cms",responses:{[S]:{body:F}}},docs:{description:{component:"The search above the page tree: after two characters and a pause it asks the search endpoint and lists the matches flat, each linking to the page's edit route with its status flags. The search options button opens the filter panel, and the applied filters show as removable tags once the panel closes."}}},args:{query:"",opened:!1,filter:{}}},l={},m={args:{opened:!0}},d={args:{query:"a"}},c={args:{query:"ab"},parameters:{chrome:{responses:{[n("ab")]:{body:y}}}}},p={args:{query:"sibling"},parameters:{chrome:{responses:{[n("sibling")]:{body:q}}}}},u={args:{query:"bamboo"},parameters:{chrome:{responses:{[n("bamboo")]:{body:k}}}}},g={args:{query:"zzq"},parameters:{chrome:{responses:{[n("zzq")]:{body:A}}}}},h={args:{query:"about"},parameters:{chrome:{responses:{[n("about")]:{status:403,body:R}}}}},z="SilverStripe\\CMS\\Controllers\\CMSSiteTreeFilter_StatusDeletedPages",I={FilterClass:z,LastEdited_SearchFrom:"2026-01-01",LastEdited_SearchTo:"2026-01-31"},o={args:{filter:I},parameters:{chrome:{responses:{[S]:{body:F},"admin/pages/tree/search?filter[LastEdited_SearchFrom]=2026-01-01":{body:y}}},docs:{description:{story:"Filters without a term: the applied filters as tags under the field, and the pages they match."}}}},b={args:{filter:I},parameters:o.parameters,play:async({canvasElement:e})=>{(await C(()=>e.querySelector('button[aria-label="Search options"]'),"the search options button")).click(),await C(()=>e.ownerDocument.querySelector("#pages-search-input_filters select"),"the open filter panel")}},Gt=["Empty","Opened","TooShort","Results","AllFlagged","MoreThanShown","NoResults","SessionExpired","FiltersApplied","FiltersOpen"];l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:"{}",...l.parameters?.docs?.source}}};m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  args: {
+    opened: true
+  }
+}`,...m.parameters?.docs?.source}}};d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'a'
+  }
+}`,...d.parameters?.docs?.source}}};c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'ab'
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [search('ab')]: {
+          body: twoResults
+        }
+      }
+    }
+  }
+}`,...c.parameters?.docs?.source}}};p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'sibling'
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [search('sibling')]: {
+          body: siblingResults
+        }
+      }
+    }
+  }
+}`,...p.parameters?.docs?.source}}};u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'bamboo'
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [search('bamboo')]: {
+          body: manyResults
+        }
+      }
+    }
+  }
+}`,...u.parameters?.docs?.source}}};g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'zzq'
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [search('zzq')]: {
+          body: noResults
+        }
+      }
+    }
+  }
+}`,...g.parameters?.docs?.source}}};h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  args: {
+    query: 'about'
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [search('about')]: {
+          status: 403,
+          body: notLoggedIn
+        }
+      }
+    }
+  }
+}`,...h.parameters?.docs?.source}}};o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  args: {
+    filter: appliedFilter
+  },
+  parameters: {
+    chrome: {
+      responses: {
+        [searchSchemaUrl]: {
+          body: searchForm
+        },
+        'admin/pages/tree/search?filter[LastEdited_SearchFrom]=2026-01-01': {
+          body: twoResults
+        }
+      }
+    },
+    docs: {
+      description: {
+        story: 'Filters without a term: the applied filters as tags under the field, and the pages they match.'
+      }
+    }
+  }
+}`,...o.parameters?.docs?.source}}};b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{
+  args: {
+    filter: appliedFilter
+  },
+  parameters: FiltersApplied.parameters,
+  play: async ({
+    canvasElement
+  }) => {
+    (await waitFor(() => canvasElement.querySelector<HTMLButtonElement>('button[aria-label="Search options"]'), 'the search options button')).click();
+    await waitFor(() => canvasElement.ownerDocument.querySelector('#pages-search-input_filters select'), 'the open filter panel');
+  }
+}`,...b.parameters?.docs?.source}}};export{p as AllFlagged,l as Empty,o as FiltersApplied,b as FiltersOpen,u as MoreThanShown,g as NoResults,m as Opened,c as Results,h as SessionExpired,d as TooShort,Gt as __namedExportsOrder,zt as default};
