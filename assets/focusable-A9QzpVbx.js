@@ -1,0 +1,1 @@
+const e=["a[href]","button:not(:disabled)",'input:not(:disabled):not([type="hidden"])',"select:not(:disabled)","textarea:not(:disabled)","iframe","summary",'[contenteditable]:not([contenteditable="false"])',"[tabindex]"],n=e.map(t=>`${t}:not([tabindex="-1"])`).join(", ");function a(t){return t?.querySelector(n)??null}export{a as f,n as t};

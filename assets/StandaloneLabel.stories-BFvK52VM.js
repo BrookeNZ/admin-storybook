@@ -1,0 +1,5 @@
+import{S as r}from"./StandaloneLabel-DoK0OZTf.js";import"./jsx-runtime-u17CrQMm.js";import"./FieldHolderParts-lsjlDX1u.js";import"./fieldLayoutContext-sbvHYxYV.js";import"./iframe-CE24dKuq.js";import"./preload-helper-PPVm8Dsz.js";import"./iconSizeContext-CEAqKKiq.js";import"./classNames-CN4lTu6a.js";import"./Heading-33s2IbqJ.js";import"./VisuallyHidden-BOOSNEOQ.js";import"./i18n-gcXbswCU.js";import"./icons-C4GFF_io.js";import"./Icon-Biz6ZUIZ.js";const f={title:"StandaloneLabel",component:r,tags:["autodocs"],parameters:{docs:{description:{component:"A label with no control of its own, inset to line up with the fields. `htmlFor` names the control that it is for."}}},args:{id:"CompletionLabel",children:"Show on completion"}},o={},t={args:{htmlFor:"CompletionMessage"}},S=["Default","ForAControl"];o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:"{}",...o.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`{
+  args: {
+    htmlFor: 'CompletionMessage'
+  }
+}`,...t.parameters?.docs?.source}}};export{o as Default,t as ForAControl,S as __namedExportsOrder,f as default};

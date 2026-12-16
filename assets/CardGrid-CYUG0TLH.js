@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-u17CrQMm.js";import{c as d}from"./classNames-CN4lTu6a.js";const i=({children:e,className:r,...a})=>s.jsx("div",{...a,className:d("admin-card-grid",r),children:e});i.__docgenInfo={description:"",methods:[],displayName:"CardGrid",props:{children:{required:!0,tsType:{name:"ReactReactNode",raw:"React.ReactNode"},description:""}}};export{i as C};

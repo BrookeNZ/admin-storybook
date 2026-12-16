@@ -1,1 +1,0 @@
-import{d as a}from"./describedBy-C2HmAjFO.js";function e(i,r){return{"aria-invalid":i.error?!0:void 0,"aria-describedby":[a(i),r].filter(Boolean).join(" ")||void 0}}function n(i,r){return!i&&!r?{}:{"aria-required":i||void 0,"aria-invalid":!!r}}export{e as c,n as r};
