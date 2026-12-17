@@ -1,0 +1,1 @@
+import{u as t}from"./useLoadingDelay-Cl4lYeHG.js";const u=({isFirstLoad:o,isFetching:a=!1,firstLoadShown:e,refetchIncludesFirstLoad:n=!1})=>{const c=t(e===void 0&&o),s=e??c,l=t(a&&(n||!o));return{isPlaceholder:o||s,showFirstLoad:s,showRefetch:l}};export{u};

@@ -1,0 +1,56 @@
+import{j as n}from"./jsx-runtime-u17CrQMm.js";import{r as u}from"./iframe-DttwC-UU.js";import{C as c}from"./ChoiceMenu-CaQxG_cp.js";import{E as d,b as v,c as h}from"./icons-B-MB8jhI.js";import"./preload-helper-PPVm8Dsz.js";import"./Button-skf6KGAv.js";import"./ButtonBase-BG_A8ldD.js";import"./linkContext-A2A3d-RT.js";import"./children-PqTsRWE8.js";import"./IconLabel-gM4A6eQb.js";import"./iconSizeContext-BuR99xQB.js";import"./classNames-CN4lTu6a.js";import"./Popover-BNspI00w.js";import"./SearchField-D-q73R60.js";import"./FieldHolderParts-DNxcW067.js";import"./fieldLayoutContext-DAHDVJin.js";import"./Heading-33s2IbqJ.js";import"./VisuallyHidden-BOOSNEOQ.js";import"./i18n-gcXbswCU.js";import"./useMergedRef-CPIhMyKO.js";import"./Text-DrCnfOFi.js";import"./AnchoredLayer-Q7oerUGa.js";import"./index-xlO9x2kp.js";import"./index-D_ka9Hme.js";import"./Icon-CexA2mI7.js";const b=e=>{const[a,l]=u.useState(e.value),p=e.options.find(m=>m.value===a);return n.jsx(c,{...e,title:e.title===void 0?void 0:p?.label??e.title,value:a,onChange:l})},F={title:"ChoiceMenu",component:c,tags:["autodocs"],parameters:{docs:{description:{component:"A menu button that picks one value. Each option is a radio item, and the checked one takes the checked background."}}},render:e=>n.jsx(b,{...e}),args:{id:"Sort","aria-label":"Sort files",title:"Choose a sort",variant:"tertiary",align:"start",options:[{value:"title",label:"Title"},{value:"created",label:"Date created"},{value:"size",label:"Size",disabled:!0}],value:"created",onChange:()=>{}}},o={},r={play:async({canvas:e,userEvent:a})=>{await a.click(e.getByRole("button",{name:"Date created"}))}},t={args:{id:"Mode","aria-label":"View",title:"Split",options:[{value:"edit",label:"Edit",icon:n.jsx(d,{})},{value:"split",label:"Split",icon:n.jsx(v,{})},{value:"preview",label:"Preview",icon:n.jsx(h,{})}],value:"split"},play:async({canvas:e,userEvent:a})=>{await a.click(e.getByRole("button",{name:"Split"}))}},s={args:{...t.args,checkedTone:"accent"},play:t.play},i={args:{value:null},play:async({canvas:e,userEvent:a})=>{await a.click(e.getByRole("button",{name:"Choose a sort"}))}},G=["Default","Open","WithIcons","CheckedTone","NoneChosen"];o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:"{}",...o.parameters?.docs?.source}}};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`{
+  play: async ({
+    canvas,
+    userEvent
+  }) => {
+    await userEvent.click(canvas.getByRole('button', {
+      name: 'Date created'
+    }));
+  }
+}`,...r.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`{
+  args: {
+    id: 'Mode',
+    'aria-label': 'View',
+    title: 'Split',
+    options: [{
+      value: 'edit',
+      label: 'Edit',
+      icon: <EditIcon />
+    }, {
+      value: 'split',
+      label: 'Split',
+      icon: <SplitViewIcon />
+    }, {
+      value: 'preview',
+      label: 'Preview',
+      icon: <PreviewIcon />
+    }],
+    value: 'split'
+  },
+  play: async ({
+    canvas,
+    userEvent
+  }) => {
+    await userEvent.click(canvas.getByRole('button', {
+      name: 'Split'
+    }));
+  }
+}`,...t.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  args: {
+    ...WithIcons.args,
+    checkedTone: 'accent'
+  },
+  play: WithIcons.play
+}`,...s.parameters?.docs?.source}}};i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{
+  args: {
+    value: null
+  },
+  play: async ({
+    canvas,
+    userEvent
+  }) => {
+    await userEvent.click(canvas.getByRole('button', {
+      name: 'Choose a sort'
+    }));
+  }
+}`,...i.parameters?.docs?.source}}};export{s as CheckedTone,o as Default,i as NoneChosen,r as Open,t as WithIcons,G as __namedExportsOrder,F as default};
