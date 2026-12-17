@@ -1,1 +1,0 @@
-import{v as a,S as o,P as c,F as e,a as n,U as s,B as t,c as i,E as r,A as I,w as k}from"./icons-B-MB8jhI.js";const d={"back-in-time":k,box:I,edit:r,eye:i,"left-open":t,"link-broken":s,plus:n,"plus-thin":n,"right-open":e,rocket:c,save:o,tick:o,trash:a};export{d as a};
